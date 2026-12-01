@@ -11,7 +11,7 @@ workflows:
         - 'actions/setup-node@v6.3.0'
         - 'actions/upload-pages-artifact@v5.0.0'
         - 'pnpm/action-setup@v5.0.0'
-        - 'raviqqe/muffy@v0.5.9'
+        - 'raviqqe/muffy@v0.5.10'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v6.3.0'
@@ -86,9 +86,9 @@ dependencies:
         repo_id: 629874716
         uses:
             - 'lycheeverse/lychee-action@8646ba30535128ac92d33dfc9133794bfdd9b411'
-    'raviqqe/muffy@v0.5.9':
-        ref: 'v0.5.9'
-        commit: 'sha1-de958736cb9a72a6274a6e9e269f2536b2a7611d'
+    'raviqqe/muffy@v0.5.10':
+        ref: 'v0.5.10'
+        commit: 'sha1-4f60212decaf4c619f2d71fa8b3160bfcabac442'
         owner_id: 9584358
         repo_id: 972941557
         uses:
