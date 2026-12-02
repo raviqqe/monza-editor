@@ -20,16 +20,17 @@
     "test": "vitest"
   },
   "dependencies": {
+    "@solidjs/web": "^2.0.4",
     "monza-editor": "workspace:^",
     "solid-js": "^2.0.4"
   },
   "devDependencies": {
     "@raviqqe/tsconfig": "^3.0.5",
-    "@solidjs/testing-library": "^0.8.10",
-    "rolldown-plugin-solid": "^0.2.1",
+    "@solidjs/testing-library": "^1.0.0-rc.2",
+    "@solidjs/vite-plugin": "^3.0.1",
     "tsdown": "^0.23.7",
     "typescript": "^6.0.3",
-    "vite-plugin-solid": "^2.11.17",
+    "unplugin-solid": "^3.0.0",
     "vitest": "^5.1.2"
   }
 }
