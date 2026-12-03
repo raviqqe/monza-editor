@@ -1,5 +1,5 @@
-import solid from "rolldown-plugin-solid";
 import { defineConfig } from "tsdown";
+import solid from "unplugin-solid/rolldown";
 
 export default defineConfig([
   {

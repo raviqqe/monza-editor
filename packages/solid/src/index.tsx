@@ -1,5 +1,6 @@
+import type { JSX } from "@solidjs/web";
 import { initialize, type RenderOptions, styles } from "monza-editor";
-import { type JSX, onMount } from "solid-js";
+import { onSettled } from "solid-js";
 
 interface Props extends Omit<RenderOptions, "highlight"> {
   class?: string;
@@ -12,7 +13,7 @@ export const Editor = (props: Props): JSX.Element => {
   let pre: HTMLPreElement | undefined;
   let code: HTMLElement | undefined;
 
-  onMount(() => {
+  onSettled(() => {
     if (textarea && pre && code) {
       initialize({
         ...props,
@@ -26,7 +27,11 @@ export const Editor = (props: Props): JSX.Element => {
 
   return (
     <div class={`${styles.root} ${props.class}`} id={props.id}>
-      <textarea class={styles.textarea} ref={textarea} value={props.value} />
+      <textarea
+        class={styles.textarea}
+        defaultValue={props.value}
+        ref={textarea}
+      />
       <pre class={styles.pre} ref={pre}>
         <code class={styles.code} ref={code} />
       </pre>
