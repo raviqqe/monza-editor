@@ -20,8 +20,8 @@ const { id, language, theme, darkTheme, value, ...props } = Astro.props;
   data-language={serializeLanguage(language)}
   data-theme={JSON.stringify(theme)}
 >
-  <div class={`${styles.root} ${props.class}`} id={id}>
-    <textarea class={styles.textarea}>{value}</textarea>
+  <div class={`${styles.root} ${props.class}`}>
+    <textarea class={styles.textarea} id={id}>{value}</textarea>
     <pre class={styles.pre}><code class={styles.code} /></pre>
   </div>
 </monza-editor>
