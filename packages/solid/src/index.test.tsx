@@ -6,17 +6,11 @@ it("renders", () => {
   render(() => <Editor onHighlight={(text) => text} />);
 });
 
-it("sets an identifier on a text area", () => {
-  expect(
-    render(() => (
-      <Editor id="foo" onHighlight={(text) => text} />
-    )).container.querySelector("textarea")?.id,
-  ).toBe("foo");
-});
+it("sets an identifier only on a text area", () => {
+  const { container } = render(() => (
+    <Editor id="foo" onHighlight={(text) => text} />
+  ));
 
-it("sets no identifier on a root element", () => {
-  expect(
-    render(() => <Editor id="foo" onHighlight={(text) => text} />).container
-      .firstElementChild?.id,
-  ).toBe("");
+  expect(container.querySelector("textarea")?.id).toBe("foo");
+  expect(container.firstElementChild?.hasAttribute("id")).toBe(false);
 });
