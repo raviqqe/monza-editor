@@ -15,6 +15,15 @@ it("renders a value", () => {
   expect(container.querySelector("textarea")?.value).toBe("foo");
 });
 
+it("sets an identifier only on a text area", () => {
+  const { container } = render(() => (
+    <Editor id="foo" onHighlight={(text) => text} />
+  ));
+
+  expect(container.querySelector("textarea")?.id).toBe("foo");
+  expect(container.firstElementChild?.hasAttribute("id")).toBe(false);
+});
+
 it("keeps text on a class change", () => {
   const [name, setName] = createSignal("foo");
   const { container } = render(() => (

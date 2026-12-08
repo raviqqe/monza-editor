@@ -33,8 +33,8 @@ export const Editor = ({
   }, [textarea.current, pre.current, code.current]);
 
   return (
-    <div className={`${styles.root} ${className}`} id={id}>
-      <textarea className={styles.textarea} ref={textarea} />
+    <div className={`${styles.root} ${className}`}>
+      <textarea className={styles.textarea} id={id} ref={textarea} />
       <pre className={styles.pre} ref={pre}>
         <code className={styles.code} ref={code} />
       </pre>

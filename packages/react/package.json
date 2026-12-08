@@ -1,6 +1,6 @@
 {
   "name": "@monza-editor/react",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "React component of Monza editor",
   "license": "MIT",
   "repository": "https://github.com/raviqqe/monza-editor",
@@ -28,7 +28,7 @@
     "@raviqqe/tsconfig": "^3.0.5",
     "@testing-library/react": "^16.3.3",
     "@types/react": "^19.3.3",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }

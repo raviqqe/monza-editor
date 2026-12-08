@@ -26,10 +26,11 @@ export const Editor = (props: Props): JSX.Element => {
   });
 
   return (
-    <div class={`${styles.root} ${props.class}`} id={props.id}>
+    <div class={`${styles.root} ${props.class}`}>
       <textarea
         class={styles.textarea}
         defaultValue={props.value}
+        id={props.id}
         ref={textarea}
       />
       <pre class={styles.pre} ref={pre}>

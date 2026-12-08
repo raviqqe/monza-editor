@@ -1,6 +1,6 @@
 {
   "name": "@monza-editor/preact",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "Preact component of Monza editor",
   "license": "MIT",
   "repository": "https://github.com/raviqqe/monza-editor",
@@ -27,7 +27,7 @@
     "@raviqqe/react-tsconfig": "^2.0.5",
     "@raviqqe/tsconfig": "^3.0.5",
     "@testing-library/preact": "^3.2.6",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }

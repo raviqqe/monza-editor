@@ -1,6 +1,6 @@
 {
   "name": "@monza-editor/solid",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "Solid.js component of Monza editor",
   "license": "MIT",
   "repository": "https://github.com/raviqqe/monza-editor",
@@ -28,7 +28,7 @@
     "@raviqqe/tsconfig": "^3.0.5",
     "@solidjs/testing-library": "^1.0.0-rc.2",
     "@solidjs/vite-plugin": "^3.0.1",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "typescript": "^6.0.3",
     "unplugin-solid": "^3.0.0",
     "vitest": "^5.1.2"
