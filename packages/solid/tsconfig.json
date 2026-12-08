@@ -2,7 +2,7 @@
   "extends": "@raviqqe/tsconfig",
   "compilerOptions": {
     "jsx": "preserve",
-    "jsxImportSource": "solid-js",
+    "jsxImportSource": "@solidjs/web",
     "noEmit": true
   },
   "include": ["src"]

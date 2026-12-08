@@ -1,8 +1,8 @@
-/* @jsxImportSource solid-js */
+/* @jsxImportSource @solidjs/web */
 
 import "monza-editor/style.css";
 import { Editor } from "@monza-editor/solid";
-import type { JSX } from "solid-js";
+import type { JSX } from "@solidjs/web";
 import { highlight } from "../../utility.js";
 import styles from "./Example.module.css";
 
