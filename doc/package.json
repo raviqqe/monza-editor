@@ -13,7 +13,7 @@
     "@monza-editor/preact": "workspace:*",
     "@monza-editor/react": "workspace:*",
     "@monza-editor/solid": "workspace:*",
-    "@solidjs/web": "^2.0.4",
+    "@solidjs/web": "^2.0.5",
     "monza-editor": "workspace:*",
     "picolight": "^0.3.5",
     "preact": "^11.3.0",
