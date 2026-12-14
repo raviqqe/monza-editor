@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@raviqqe/tsconfig": "^3.0.5",
-    "@rslib/core": "^1.1.1",
+    "@rslib/core": "^1.1.2",
     "jsdom": "^31.2.0",
     "typescript": "^6.0.3",
     "typescript-plugin-css-modules": "^5.3.1",
