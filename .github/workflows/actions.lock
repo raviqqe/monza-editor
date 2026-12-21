@@ -11,7 +11,7 @@ workflows:
         - 'actions/setup-node@v6.3.0'
         - 'actions/upload-pages-artifact@v5.0.0'
         - 'pnpm/action-setup@v5.0.0'
-        - 'raviqqe/muffy@v0.5.10'
+        - 'raviqqe/muffy@v0.5.11'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v6.3.0'
@@ -74,9 +74,9 @@ dependencies:
         commit: 'sha1-fc06bc1257f339d1d5d8b3a19a8cae5388b55320'
         owner_id: 21320719
         repo_id: 262289747
-    'raviqqe/muffy@v0.5.10':
-        ref: 'v0.5.10'
-        commit: 'sha1-4f60212decaf4c619f2d71fa8b3160bfcabac442'
+    'raviqqe/muffy@v0.5.11':
+        ref: 'v0.5.11'
+        commit: 'sha1-5867596353c689f9b2b0d6178ca9b9479ef20790'
         owner_id: 9584358
         repo_id: 972941557
         uses:
