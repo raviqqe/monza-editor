@@ -28,7 +28,7 @@
     "@astrojs/react": "^7.1.10",
     "@astrojs/solid-js": "^8.0.1",
     "@types/react": "^19.3.4",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "typescript": "^6.0.3"
   }
 }
