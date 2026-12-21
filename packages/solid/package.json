@@ -29,7 +29,7 @@
     "@solidjs/testing-library": "^1.0.0-rc.2",
     "@solidjs/vite-plugin": "^3.0.1",
     "tsdown": "^0.23.10",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "unplugin-solid": "^3.0.0",
     "vitest": "^5.1.2"
   }
