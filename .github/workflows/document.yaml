@@ -49,7 +49,7 @@ jobs:
         working-directory: doc
       - run: pnpm preview &
         working-directory: doc
-      - uses: raviqqe/muffy@v0.5.11
+      - uses: raviqqe/muffy@v0.5.12
         with:
           config: muffy.local.toml
   web_release_test:
@@ -58,7 +58,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/muffy@v0.5.11
+      - uses: raviqqe/muffy@v0.5.12
   document:
     needs:
       - web_build
