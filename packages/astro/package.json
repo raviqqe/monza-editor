@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@raviqqe/tsconfig": "^3.0.5",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "typescript": "^7.1.2"
   }
 }

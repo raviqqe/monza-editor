@@ -22,13 +22,13 @@
     "solid-js": "^2.0.4"
   },
   "devDependencies": {
-    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/mdx": "^8.2.1",
     "@astrojs/preact": "^6.1.7",
-    "@astrojs/react": "^7.1.10",
+    "@astrojs/react": "^7.1.11",
     "@astrojs/solid-js": "^8.0.1",
     "@astrojs/ts-content-mapper": "^0.2.1",
     "@types/react": "^19.3.4",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "typescript": "^7.1.2"
   }
 }
