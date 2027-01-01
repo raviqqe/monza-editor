@@ -34,9 +34,6 @@ jobs:
       id-token: write
       pages: write
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: https://raviqqe.com/monza-editor/
     steps:
       - uses: actions/deploy-pages@v5.0.1
   web_test:
