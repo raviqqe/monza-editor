@@ -28,7 +28,7 @@
     "@astrojs/solid-js": "^8.0.1",
     "@astrojs/ts-content-mapper": "^0.2.1",
     "@types/react": "^19.3.4",
-    "astro": "^7.5.3",
+    "astro": "^7.5.4",
     "typescript": "^7.1.2"
   }
 }
